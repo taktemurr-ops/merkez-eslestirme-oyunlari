@@ -148,7 +148,7 @@ dependency_overrides:
   eslestirme_motoru:
     git:
       url: https://github.com/taktemurr-ops/eslestirme-motoru
-      ref: 582aa50c4c0ed6d1729dd4dc12656c0923230c89
+      ref: a9a82b4a258f748572fbd86516776c8588331c1b
 
 dev_dependencies:
   flutter_test:
