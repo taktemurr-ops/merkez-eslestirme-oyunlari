@@ -1,1 +1,1 @@
-27 eşleştirme oyunu tek uygulamada: üçlü, mahjong, sıralama ve fazlası!
+Üçlü eşleştirme, mahjong, yün ve raf sıralama: 27 eşleştirme oyunu.

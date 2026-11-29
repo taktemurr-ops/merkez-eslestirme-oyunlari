@@ -1,1 +1,1 @@
-27 eşleştirme oyunu tek uygulamada: üçlü, mahjong, sıralama ve fazlası!
+Üçlü eşleştirmeden mahjonga, yün sıralamadan farkı bulmaya 27 oyun. Her bölüm çözülebilir; ipucu ve geri al hep elinin altında.
