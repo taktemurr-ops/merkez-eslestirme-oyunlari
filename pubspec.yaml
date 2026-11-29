@@ -13,7 +13,7 @@ dependencies:
   studio_core:
     git:
       url: https://github.com/taktemurr-ops/studio-core
-      ref: ce302f89b16086124bb2d91c75d0b2365e851239
+      ref: 11fc5fe0da0b93c6ba5fdbfd62ab4d68a245926c
   # Merkezdeki oyunlar (her biri kendi deposunda)
   oyun_uclu_eslestirme:
     git:
@@ -144,11 +144,11 @@ dependency_overrides:
   studio_core:
     git:
       url: https://github.com/taktemurr-ops/studio-core
-      ref: ce302f89b16086124bb2d91c75d0b2365e851239
+      ref: 11fc5fe0da0b93c6ba5fdbfd62ab4d68a245926c
   eslestirme_motoru:
     git:
       url: https://github.com/taktemurr-ops/eslestirme-motoru
-      ref: 64358801e32d2def542e64cd8d49aac27e81de8c
+      ref: dbb03932f9932517d1f577ee037ec98fe129f3fe
 
 dev_dependencies:
   flutter_test:
